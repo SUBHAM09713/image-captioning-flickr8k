@@ -1,0 +1,487 @@
+{
+ "vocab": 2533,
+ "train_images": 6000,
+ "test_images": 1000,
+ "systems": {
+  "Human (caption 1 vs the other four)": {
+   "BLEU-1": 63.7,
+   "BLEU-4": 21.0,
+   "CIDEr": 79.3,
+   "distinct_captions_%": 100.0,
+   "words_used": 1501,
+   "copied_from_training_%": 1.1,
+   "mean_length": 11.1
+  },
+  "Nearest training image's caption": {
+   "BLEU-1": 45.1,
+   "BLEU-4": 8.8,
+   "CIDEr": 28.8,
+   "distinct_captions_%": 86.4,
+   "words_used": 1334,
+   "copied_from_training_%": 100.0,
+   "mean_length": 12.9
+  },
+  "Transformer, one pooled image vector, greedy": {
+   "BLEU-1": 60.1,
+   "BLEU-4": 18.6,
+   "CIDEr": 51.4,
+   "distinct_captions_%": 96.1,
+   "words_used": 519,
+   "copied_from_training_%": 6.7,
+   "mean_length": 11.0
+  },
+  "Transformer, one pooled image vector, beam 3": {
+   "BLEU-1": 62.2,
+   "BLEU-4": 21.0,
+   "CIDEr": 57.4,
+   "distinct_captions_%": 94.9,
+   "words_used": 532,
+   "copied_from_training_%": 8.2,
+   "mean_length": 10.6
+  },
+  "Transformer, attention over 7x7 regions, greedy": {
+   "BLEU-1": 60.3,
+   "BLEU-4": 18.8,
+   "CIDEr": 51.6,
+   "distinct_captions_%": 94.9,
+   "words_used": 433,
+   "copied_from_training_%": 5.3,
+   "mean_length": 11.0
+  },
+  "Transformer, attention over 7x7 regions, beam 3": {
+   "BLEU-1": 64.1,
+   "BLEU-4": 22.3,
+   "CIDEr": 58.7,
+   "distinct_captions_%": 92.9,
+   "words_used": 434,
+   "copied_from_training_%": 6.6,
+   "mean_length": 10.3
+  },
+  "BLIP-base (pretrained reference, not trained here)": {
+   "BLEU-1": 64.0,
+   "BLEU-4": 26.6,
+   "CIDEr": 67.1,
+   "distinct_captions_%": 79.5,
+   "words_used": 492,
+   "copied_from_training_%": 7.2,
+   "mean_length": 6.8
+  }
+ },
+ "curves": {
+  "one pooled image vector": [
+   [
+    1,
+    4.754,
+    14.3
+   ],
+   [
+    2,
+    3.907,
+    34.9
+   ],
+   [
+    3,
+    3.804,
+    40.0
+   ],
+   [
+    4,
+    3.399,
+    44.9
+   ],
+   [
+    5,
+    3.49,
+    43.7
+   ],
+   [
+    6,
+    3.312,
+    43.2
+   ],
+   [
+    7,
+    3.237,
+    46.1
+   ],
+   [
+    8,
+    3.161,
+    47.8
+   ],
+   [
+    9,
+    3.074,
+    47.8
+   ],
+   [
+    10,
+    3.103,
+    47.0
+   ],
+   [
+    11,
+    2.985,
+    46.6
+   ],
+   [
+    12,
+    2.867,
+    46.2
+   ],
+   [
+    13,
+    2.744,
+    48.4
+   ],
+   [
+    14,
+    2.768,
+    48.1
+   ],
+   [
+    15,
+    2.726,
+    49.3
+   ],
+   [
+    16,
+    2.675,
+    49.4
+   ],
+   [
+    17,
+    2.797,
+    48.2
+   ],
+   [
+    18,
+    2.646,
+    47.9
+   ],
+   [
+    19,
+    2.647,
+    48.5
+   ],
+   [
+    20,
+    2.65,
+    48.2
+   ]
+  ],
+  "attention over 7x7 regions": [
+   [
+    1,
+    4.579,
+    25.3
+   ],
+   [
+    2,
+    3.827,
+    44.2
+   ],
+   [
+    3,
+    3.721,
+    45.3
+   ],
+   [
+    4,
+    3.293,
+    47.8
+   ],
+   [
+    5,
+    3.324,
+    45.7
+   ],
+   [
+    6,
+    3.108,
+    49.6
+   ],
+   [
+    7,
+    3.028,
+    47.9
+   ],
+   [
+    8,
+    2.976,
+    48.7
+   ],
+   [
+    9,
+    2.882,
+    48.8
+   ],
+   [
+    10,
+    2.887,
+    47.2
+   ],
+   [
+    11,
+    2.705,
+    46.5
+   ],
+   [
+    12,
+    2.628,
+    45.8
+   ],
+   [
+    13,
+    2.487,
+    46.9
+   ],
+   [
+    14,
+    2.493,
+    45.4
+   ],
+   [
+    15,
+    2.476,
+    46.7
+   ],
+   [
+    16,
+    2.434,
+    48.5
+   ],
+   [
+    17,
+    2.479,
+    46.7
+   ],
+   [
+    18,
+    2.372,
+    46.6
+   ],
+   [
+    19,
+    2.368,
+    47.0
+   ],
+   [
+    20,
+    2.382,
+    46.4
+   ]
+  ]
+ },
+ "examples": [
+  {
+   "index": 0,
+   "Nearest training image's caption": "A little black dog and a large brown dog are out in the snow .",
+   "Transformer, one pooled image vector, greedy": "a brown dog is running on snow",
+   "Transformer, one pooled image vector, beam 3": "a large brown dog and a small black dog are playing in the snow",
+   "Transformer, attention over 7x7 regions, greedy": "a large brown dog is running through the snow",
+   "Transformer, attention over 7x7 regions, beam 3": "a large brown dog is running through the snow",
+   "BLIP-base (pretrained reference, not trained here)": "two dogs playing in the snow",
+   "references": [
+    "The dogs are in the snow in front of a fence .",
+    "The dogs play on the snow .",
+    "Two brown dogs playfully fight in the snow .",
+    "Two brown dogs wrestle in the snow .",
+    "Two dogs playing in the snow ."
+   ]
+  },
+  {
+   "index": 83,
+   "Nearest training image's caption": "A man in a red shirt climbs a sheer cliff face over the tree tops .",
+   "Transformer, one pooled image vector, greedy": "a man in a red shirt is climbing a rock",
+   "Transformer, one pooled image vector, beam 3": "a man is climbing up a rocky hill",
+   "Transformer, attention over 7x7 regions, greedy": "a man in a red shirt is climbing a rock while another man in a red shirt",
+   "Transformer, attention over 7x7 regions, beam 3": "a man in a red shirt is rock climbing",
+   "BLIP-base (pretrained reference, not trained here)": "a boy sitting on a rock",
+   "references": [
+    "A boy climbs rocks .",
+    "A boy crawls through a rock tunnel with his brother and father behind him .",
+    "A man watches two small boys playing in a naturally formed rock .",
+    "Children playing on rocks .",
+    "Kids play in a rocky area ."
+   ]
+  },
+  {
+   "index": 166,
+   "Nearest training image's caption": "A small white dog and large brown dog play on the grass .",
+   "Transformer, one pooled image vector, greedy": "a brown dog is running through the grass",
+   "Transformer, one pooled image vector, beam 3": "a brown dog is running through the grass",
+   "Transformer, attention over 7x7 regions, greedy": "a brown dog is running through the grass",
+   "Transformer, attention over 7x7 regions, beam 3": "a brown dog is running through the grass",
+   "BLIP-base (pretrained reference, not trained here)": "a dog laying in the grass",
+   "references": [
+    "A brown dog laying in the grass with a white chew toy .",
+    "A brown dog lying in the grass playing with a white rag .",
+    "A brown dog sitting on grass",
+    "A dog sitting on grass .",
+    "Orange dog with knotted white rag on grass ."
+   ]
+  },
+  {
+   "index": 249,
+   "Nearest training image's caption": "A black dog swims through the water .",
+   "Transformer, one pooled image vector, greedy": "a black dog is swimming in the water",
+   "Transformer, one pooled image vector, beam 3": "a black dog is swimming with a stick in its mouth",
+   "Transformer, attention over 7x7 regions, greedy": "a black dog is running through the water",
+   "Transformer, attention over 7x7 regions, beam 3": "a black dog runs through the water with a stick in his mouth",
+   "BLIP-base (pretrained reference, not trained here)": "a black dog jumping into a body of water",
+   "references": [
+    "A black dog is leaping into a creek .",
+    "A black dog is leaping over a stream of running water .",
+    "A black dog jumping off a river bank near a wooded area .",
+    "A wet black dog jumping into a lake .",
+    "A wet black dog leaps across a stream ."
+   ]
+  },
+  {
+   "index": 332,
+   "Nearest training image's caption": "The man is going down stairs on a unicycle .",
+   "Transformer, one pooled image vector, greedy": "a boy in a black shirt is jumping off of a wooden platform",
+   "Transformer, one pooled image vector, beam 3": "a boy in a black shirt is jumping off of a wooden bench",
+   "Transformer, attention over 7x7 regions, greedy": "a man is jumping a railing on a wooden fence",
+   "Transformer, attention over 7x7 regions, beam 3": "a man in a yellow shirt is skateboarding down a flight of stairs",
+   "BLIP-base (pretrained reference, not trained here)": "a man riding a skateboard down a set of stairs",
+   "references": [
+    "A guy riding something down steps .",
+    "A man skates down a long outdoor stairway .",
+    "A young man attempts to ride a unicycle down an outdoor stairway stained with moss .",
+    "the man is pedaling the tiny bike down the steps .",
+    "Two men walk down a stone stairway , one is riding a unicycle ."
+   ]
+  },
+  {
+   "index": 415,
+   "Nearest training image's caption": "A boy does a toe touch in front of a tree .",
+   "Transformer, one pooled image vector, greedy": "a girl in a pink shirt is jumping on a skateboard",
+   "Transformer, one pooled image vector, beam 3": "a girl does a trick on a skateboard",
+   "Transformer, attention over 7x7 regions, greedy": "a girl in a pink shirt is skateboarding on a wooden bench",
+   "Transformer, attention over 7x7 regions, beam 3": "a girl in a pink shirt is skateboarding on a wooden structure",
+   "BLIP-base (pretrained reference, not trained here)": "a young girl jumping on a skateboard in the air",
+   "references": [
+    "A barefoot red-headed girl jumping over a rail .",
+    "a girl jumps on the trampoline .",
+    "A young girl jumping over a railing or a ladder on its side .",
+    "The small red haired girl jumps on the trampoline under the tree by the shed .",
+    "The young child with red hair bounced on the trampoline ."
+   ]
+  },
+  {
+   "index": 498,
+   "Nearest training image's caption": "The woman wearing a red jacket is holding a glass and she is in front of the man in a white t-shirt .",
+   "Transformer, one pooled image vector, greedy": "a man in a blue shirt is standing next to a large blue building with a yellow ball in the background",
+   "Transformer, one pooled image vector, beam 3": "a man in a blue shirt is standing in front of a yellow building",
+   "Transformer, attention over 7x7 regions, greedy": "a man in a blue shirt and blue shorts is standing in front of a building",
+   "Transformer, attention over 7x7 regions, beam 3": "a man in a blue shirt and blue shirt is standing in front of a building",
+   "BLIP-base (pretrained reference, not trained here)": "a man wearing a blue shirt",
+   "references": [
+    "a man holding a digital camera standing outside of a huge building .",
+    "A man in a blue shirt holding a camera .",
+    "A man in a blue t-shirt holds a camera ,",
+    "a man wearing blue holds a camera .",
+    "The man in a blue shirt is holding a camera near to a boy wearing a backpack ."
+   ]
+  },
+  {
+   "index": 581,
+   "Nearest training image's caption": "A person wearing a black wetsuit jumps high above a wave with a surfboard .",
+   "Transformer, one pooled image vector, greedy": "a person in green and black pants is skiing in the snow",
+   "Transformer, one pooled image vector, beam 3": "a person in green and black pants is skiing in the snow",
+   "Transformer, attention over 7x7 regions, greedy": "a person in a green jacket is riding a green sled",
+   "Transformer, attention over 7x7 regions, beam 3": "a person in a green jacket snowboarding",
+   "BLIP-base (pretrained reference, not trained here)": "a person winds surfing in a river",
+   "references": [
+    "A kite surfer begins to fall in the ocean .",
+    "A man parasails in the choppy water .",
+    "A man wakeboards on choppy water .",
+    "A man windsurfs in a wetsuit .",
+    "A windsurfer is balancing on choppy water ."
+   ]
+  },
+  {
+   "index": 664,
+   "Nearest training image's caption": "Two black and white dogs look toward something in the air while running in a grassy field .",
+   "Transformer, one pooled image vector, greedy": "a black and white dog is jumping up to catch a ball in a grassy field",
+   "Transformer, one pooled image vector, beam 3": "a black and white dog is jumping up to catch a ball in a grassy field",
+   "Transformer, attention over 7x7 regions, greedy": "a black and white dog is running through a grassy area",
+   "Transformer, attention over 7x7 regions, beam 3": "a black and white dog is running through a grassy area",
+   "BLIP-base (pretrained reference, not trained here)": "a black and white dog standing in a field",
+   "references": [
+    "A black and white dog looking up .",
+    "A black and white dog stares up into the sky on a sunny day .",
+    "A dog in a grassy field , looking up .",
+    "A dog looking up in a grassy field .",
+    "The black and white dog is running on the grass ."
+   ]
+  },
+  {
+   "index": 747,
+   "Nearest training image's caption": "There are two small girls smiling in a hallway",
+   "Transformer, one pooled image vector, greedy": "two girls are standing in front of a house",
+   "Transformer, one pooled image vector, beam 3": "two girls are standing in front of a house",
+   "Transformer, attention over 7x7 regions, greedy": "a girl in a green shirt is holding a plastic balls",
+   "Transformer, attention over 7x7 regions, beam 3": "a girl in a green shirt is holding a plastic balls",
+   "BLIP-base (pretrained reference, not trained here)": "a garage door behind the girls",
+   "references": [
+    "a boy and a girl bouncing on a ball",
+    "The children are wearing black tights while hopping .",
+    "Two children dressed in black bounce on red and green bouncy balls in a garage .",
+    "Two kids are bouncing on colorful balls .",
+    "Two young children bouncing on balls ."
+   ]
+  },
+  {
+   "index": 830,
+   "Nearest training image's caption": "This baseball player , dressed in red and white uniform and holding a bat , is falling after being hit by a pitch .",
+   "Transformer, one pooled image vector, greedy": "two men in red and white uniforms are playing soccer",
+   "Transformer, one pooled image vector, beam 3": "two men are playing soccer on a field",
+   "Transformer, attention over 7x7 regions, greedy": "two men play with a soccer ball",
+   "Transformer, attention over 7x7 regions, beam 3": "two men play with a soccer ball",
+   "BLIP-base (pretrained reference, not trained here)": "a woman wearing a helmet",
+   "references": [
+    "A girl in a blue and white uniform tags someone in a black and red uniform .",
+    "A girl is catching a baseball before an opponent touches base .",
+    "A woman in blue has a yellow ball in her mitt .",
+    "Girl in blue tries to get a base runner number 11 out during softball game .",
+    "Two people playing ball on a field ."
+   ]
+  },
+  {
+   "index": 913,
+   "Nearest training image's caption": "A woman wearing a pink shirt jumps in the air with her arms and legs spread to her sides .",
+   "Transformer, one pooled image vector, greedy": "a girl in a pink dress jumps into the air while another girl watches",
+   "Transformer, one pooled image vector, beam 3": "a young man jumps into the air while another girl watches",
+   "Transformer, attention over 7x7 regions, greedy": "a man in a black shirt is jumping in the air",
+   "Transformer, attention over 7x7 regions, beam 3": "a girl in a pink dress jumps into the air",
+   "BLIP-base (pretrained reference, not trained here)": "a bride and groom on a wall",
+   "references": [
+    "A bride and groom jump towards each other with arms outstretched .",
+    "A groom leaps off of a stone wall and into his wife 's arms .",
+    "A man in a suit leaps toward his bride .",
+    "A man in a tuxedo jumps toward a woman in a wedding dress .",
+    "A man in wetsuit jumps towards a wet bride ."
+   ]
+  },
+  {
+   "index": 996,
+   "Nearest training image's caption": "Three children are playing together in some water .",
+   "Transformer, one pooled image vector, greedy": "a boy in a red shirt is jumping into a lake",
+   "Transformer, one pooled image vector, beam 3": "a young boy jumps into a body of water",
+   "Transformer, attention over 7x7 regions, greedy": "two children play in the water",
+   "Transformer, attention over 7x7 regions, beam 3": "two children play in the water",
+   "BLIP-base (pretrained reference, not trained here)": "a body of water",
+   "references": [
+    "A boy in a red suit plays in the water .",
+    "A boy in a red swimsuit jumps into the water to join two people .",
+    "A boy takes a flying leap into the water .",
+    "The boy in the red shorts jumps into the water to join other people .",
+    "The boy wearing red shorts is jumping into the river as other children swim ."
+   ]
+  }
+ ],
+ "minutes": 27.3
+}
